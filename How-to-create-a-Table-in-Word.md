@@ -1,7 +1,7 @@
 ### Summary
 This section will describe you how to create a simple table in MS Word.
 ### Prerequisites
-To create a table in Word, you have to open a new or existing DOCX file.
+To create a table in Word, you must know how to open a new or existing DOCX file.
 ### Steps
 Proceed as follows:
 1. Open a blank DOCX file.
