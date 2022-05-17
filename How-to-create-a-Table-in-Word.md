@@ -11,4 +11,6 @@ Proceed as follows:
 1. Enter 3 in the Number of columns and Number of rows fields.
 ### Result
 An empty table with 3 rows and 3 columns appears on the screen.
+### Example
+![table1](https://user-images.githubusercontent.com/105306400/168833775-a33e39f6-e02c-473f-bb9a-1b430369ed69.png)
 
